@@ -47,21 +47,12 @@ namespace UpsDatenAPI.Controllers
                 }
                 return Ok(Token);
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 throw;
             }
         }
-        /// <summary>
-        /// Get List of UserAccounts
-        /// </summary>
-        /// <returns>List Of UserAccounts</returns>
-        //[HttpGet]
-        //[Authorize(AuthenticationSchemes = Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme)]
-        //public IActionResult GetList()
-        //{
-        //    return Ok(logins);
-        //}
+       
 
     }
 }
