@@ -3,50 +3,50 @@
     public class UPSAuftrag
     {
         public int id { get; set; }
-        public string A { get; set; }
-        public string B { get; set; }
-        public string C { get; set; }
-        public string D { get; set; }
-        public string E { get; set; }
-        public string F { get; set; }
-        public string G { get; set; }
-        public string H { get; set; }
-        public string I { get; set; }
-        public string J { get; set; }
-        public string K { get; set; }
-        public string L { get; set; }
-        public string M { get; set; }
-        public string N { get; set; }
-        public string O { get; set; }
-        public string P { get; set; }
-        public string Q { get; set; }
-        public string R { get; set; }
-        public string S { get; set; }
-        public string T { get; set; }
-        public string U { get; set; }
-        public string V { get; set; }
-        public string W { get; set; }
-        public string X { get; set; }
-        public string Y { get; set; }
-        public string Z { get; set; }
-        public string AA { get; set; }
-        public string AB { get; set; }
-        public string AC { get; set; }
-        public string AD { get; set; }
-        public string AE { get; set; }
-        public string AF { get; set; }
-        public string AG { get; set; }
-        public string AH { get; set; }
-        public string AI { get; set; }
-        public string AJ { get; set; }
-        public string AK { get; set; }
-        public string AL { get; set; }
-        public string AM { get; set; }
-        public string TrackingId { get; set; }
-        public string Hinterlegt { get; set; }
-        public string Status { get; set; }
-        public string Entgegengenommen { get; set; }
-        public string Datum { get; set; }
+        public string A { get; set; } = string.Empty;
+        public string B { get; set; } = string.Empty;
+        public string C { get; set; } = string.Empty;
+        public string D { get; set; } = string.Empty;
+        public string E { get; set; } = string.Empty;
+        public string F { get; set; } = string.Empty;
+        public string G { get; set; } = string.Empty;
+        public string H { get; set; } = string.Empty;
+        public string I { get; set; } = string.Empty;
+        public string J { get; set; } = string.Empty;
+        public string K { get; set; } = string.Empty;
+        public string L { get; set; } = string.Empty;
+        public string M { get; set; } = string.Empty;
+        public string N { get; set; } = string.Empty;
+        public string O { get; set; } = string.Empty;
+        public string P { get; set; } = string.Empty;
+        public string Q { get; set; } = string.Empty;
+        public string R { get; set; } = string.Empty;
+        public string S { get; set; } = string.Empty;
+        public string T { get; set; } = string.Empty;
+        public string U { get; set; } = string.Empty;
+        public string V { get; set; } = string.Empty;
+        public string W { get; set; } = string.Empty;
+        public string X { get; set; } = string.Empty;
+        public string Y { get; set; } = string.Empty;
+        public string Z { get; set; } = string.Empty;
+        public string AA { get; set; } = string.Empty;
+        public string AB { get; set; } = string.Empty;
+        public string AC { get; set; } = string.Empty;
+        public string AD { get; set; } = string.Empty;
+        public string AE { get; set; } = string.Empty;
+        public string AF { get; set; } = string.Empty;
+        public string AG { get; set; } = string.Empty;
+        public string AH { get; set; } = string.Empty;
+        public string AI { get; set; } = string.Empty;
+        public string AJ { get; set; } = string.Empty;
+        public string AK { get; set; } = string.Empty;
+        public string AL { get; set; } = string.Empty;
+        public string AM { get; set; } = string.Empty;
+        public string TrackingId { get; set; } = string.Empty;
+        public string Hinterlegt { get; set; } = string.Empty;
+        public string Status { get; set; } = string.Empty;
+        public string Entgegengenommen { get; set; } = string.Empty;
+        public string Datum { get; set; } = string.Empty;
 
     }
 }

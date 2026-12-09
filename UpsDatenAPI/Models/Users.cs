@@ -6,7 +6,7 @@
         {
             get;
             set;
-        }
+        } = string.Empty;
         public Guid Id
         {
             get;
@@ -16,11 +16,11 @@
         {
             get;
             set;
-        }
+        } = string.Empty;
         public string Password
         {
             get;
             set;
-        }
+        } = string.Empty;
     }
 }

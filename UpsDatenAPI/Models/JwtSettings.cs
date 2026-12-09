@@ -11,7 +11,7 @@
             {
                 get;
                 set;
-            }
+            } = string.Empty;
             public bool ValidateIssuer
             {
                 get;
@@ -21,7 +21,7 @@
             {
                 get;
                 set;
-            }
+            } = string.Empty;
             public bool ValidateAudience
             {
                 get;
@@ -31,7 +31,7 @@
             {
                 get;
                 set;
-            }
+            } = string.Empty;
             public bool RequireExpirationTime
             {
                 get;
