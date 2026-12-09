@@ -29,10 +29,12 @@ namespace UpsDatenAPI.Controllers
             try
             {
                 var Token = new UserTokens();
-                var Valid = logins.Any(x => x.UserName.Equals(userLogins.UserName, StringComparison.OrdinalIgnoreCase));
-                if (Valid)
+
+                var user = logins.FirstOrDefault(x =>
+                    x.UserName.Equals(userLogins.UserName, StringComparison.OrdinalIgnoreCase));
+
+                if (user != null)
                 {
-                    var user = logins.FirstOrDefault(x => x.UserName.Equals(userLogins.UserName, StringComparison.OrdinalIgnoreCase));
                     Token = JwtHelpers.JwtHelpers.GenTokenkey(new UserTokens()
                     {
                         EmailId = user.EmailId,
