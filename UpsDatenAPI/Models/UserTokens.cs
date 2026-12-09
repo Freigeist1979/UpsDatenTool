@@ -6,12 +6,12 @@
         {
             get;
             set;
-        }
+        } = string.Empty;
         public string UserName
         {
             get;
             set;
-        }
+        } = string.Empty;
         public TimeSpan Validaty
         {
             get;
@@ -21,7 +21,7 @@
         {
             get;
             set;
-        }
+        } = string.Empty;
         public Guid Id
         {
             get;
@@ -31,7 +31,7 @@
         {
             get;
             set;
-        }
+        } = string.Empty;
         public Guid GuidId
         {
             get;
