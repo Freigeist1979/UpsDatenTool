@@ -9,13 +9,13 @@ namespace UpsDatenAPI.Models
         {
             get;
             set;
-        }
+        } = string.Empty;
         [Required]
         public string Password
         {
             get;
             set;
-        }
+        } = string.Empty;
         public UserLogins() { }
     }
 }
